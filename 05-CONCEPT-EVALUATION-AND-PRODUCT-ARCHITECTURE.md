@@ -372,3 +372,4 @@ td
 
 5.5 INTERACTION BETWEEN SUBSYSTEMS 
 --
+<img width="1068" height="669" alt="image" src="https://github.com/user-attachments/assets/cd7ab1f2-6394-46be-be9a-bd8b0d4eab7a" />
