@@ -515,6 +515,7 @@ td
  DESIGN 04
 --
 
-<img width="1280" height="991" alt="image" src="https://github.com/user-attachments/assets/de54ca00-efce-473f-b656-6996c4f67ed6" />
+<img width="1280" height="991" alt="image" src="https://github.com/user-attachments/assets/7210cc73-1a66-4170-927f-1d40590b14f6" />
+
 
 
