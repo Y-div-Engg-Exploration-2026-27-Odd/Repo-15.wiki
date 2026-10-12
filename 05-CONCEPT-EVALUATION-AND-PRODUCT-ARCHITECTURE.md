@@ -683,3 +683,75 @@ td
 
 (5.5.3 INTERACTION TABLE)
 --
+<html xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:x="urn:schemas-microsoft-com:office:excel" xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+
+<meta name=Generator content="Microsoft Excel">
+<!--[if !mso]>
+<style>
+v\:* {behavior:url(#default#VML);}
+o\:* {behavior:url(#default#VML);}
+x\:* {behavior:url(#default#VML);}
+.shape {behavior:url(#default#VML);}
+</style>
+<![endif]-->
+<style>
+<!--.font0
+	{color:#000000;
+	font-size:11.0pt;
+	font-family:Calibri;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-left:1px;
+	padding-right:1px;
+	mso-ignore:padding;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	mso-number-format:General;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	text-align:general;
+	vertical-align:middle;
+	white-space:nowrap;
+	mso-rotate:0;
+	mso-protection:locked visible;}
+-->
+</style>
+</head>
+<body>
+<!--StartFragment-->
+
+3. INTERACTION TABLE |   |   |   |   |  
+-- | -- | -- | -- | -- | --
+Project: Autonomous Screed Smoothing Robot (ASSR) |   |   |   |   |  
+No. | From | To | What is exchanged | Type |  
+1 | Power (5) | Mobility (1) | Battery supplies electrical power to the motor driver and drive motors. | Power |  
+2 | Power (5) | Control and Navigation (2) | Battery supplies regulated electrical power to the ESP32 controller and sensors. | Power |  
+3 | Power (5) | Laser Leveling (3) | Battery supplies electrical power to the laser leveling system and reference sensor, if battery-powered. | Power |  
+4 | Power (5) | Smoothing Mechanism (4) | Battery supplies power to the height-adjustment motor or actuator, if used. | Power |  
+5 | Control and Navigation (2) | Mobility (1) | ESP32 sends movement and turning commands to the motor driver. | Control signal |  
+6 | Control and Navigation (2) | Laser Leveling (3) | Controller receives level-reference information to help maintain the required floor height. | Sensor signal |  
+7 | Control and Navigation (2) | Smoothing Mechanism (4) | Controller sends adjustment commands to the height mechanism, if automated height adjustment is implemented. | Control signal |  
+8 | Control and Navigation (2) | Safety and Obstacle Detection (6) | Controller processes ultrasonic sensor readings and stops the robot when an obstacle is detected. | Sensor signal |  
+9 | Safety and Obstacle Detection (6) | Mobility (1) | Obstacle detection triggers a stop command through the controller and motor driver. | Control signal |  
+10 | Mobile Interface (7) | Control and Navigation (2) | Smartphone sends start, stop, and monitoring commands through Bluetooth or Wi-Fi. | Communication |  
+11 | Mobility (1) | Smoothing Mechanism (4) | Robot movement carries the smoothing blade across the pre-spread screed. | Mechanical |  
+12 | Laser Leveling (3) | Smoothing Mechanism (4) | The laser reference guides the blade-height setting to achieve the required screed level. | Reference signal |  
+
+
+<!--EndFragment-->
+</body>
+
+</html>
