@@ -57,8 +57,75 @@ td
 
 PUGH CHART 
 --
-<html xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:x="urn:schemas-microsoft-com:office:excel" xmlns="http://www.w3.org/TR/REC-html40">
+
+<head><html xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:x="urn:schemas-microsoft-com:office:excel" xmlns="http://www.w3.org/TR/REC-html40">
 <head>
+
+<meta name=Generator content="Microsoft Excel">
+<!--[if !mso]>
+<style>
+v\:* {behavior:url(#default#VML);}
+o\:* {behavior:url(#default#VML);}
+x\:* {behavior:url(#default#VML);}
+.shape {behavior:url(#default#VML);}
+</style>
+<![endif]-->
+<style>
+<!--.font0
+	{color:#000000;
+	font-size:11.0pt;
+	font-family:Calibri;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-left:1px;
+	padding-right:1px;
+	mso-ignore:padding;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	mso-number-format:General;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	text-align:general;
+	vertical-align:middle;
+	white-space:nowrap;
+	mso-rotate:0;
+	mso-protection:locked visible;}
+-->
+</style>
+</head>
+<body>
+<!--StartFragment-->
+
+\| **Design Objectives** \| **Weight** \| **Concept 1** *(Datum)* \| **Concept 2** \| **Concept 3** \| **Concept 4** \| |   |   |   |   |   |   |   |   |  
+-- | -- | -- | -- | -- | -- | -- | -- | -- | --
+\| --------------------- \| :--------: \| :---------------------: \| :-----------: \| :-----------: \| :-----------: \| |   |   |   |   |   |   |   |   |  
+\| Safety                \|      9     \|        **DATUM**        \|       +       \|       ++      \|       -       \| |   |   |   |   |   |   |   |   |  
+\| Ease of Use           \|      8     \|        **DATUM**        \|       -       \|       ++      \|       +       \| |   |   |   |   |   |   |   |   |  
+\| Portability           \|      7     \|        **DATUM**        \|       --      \|       +       \|       ++      \| |   |   |   |   |   |   |   |   |  
+\| Use of Standard Parts \|      6     \|        **DATUM**        \|       -       \|       +       \|       ++      \| |   |   |   |   |   |   |   |   |  
+\| Cost                  \|      5     \|        **DATUM**        \|       --      \|       -       \|       ++      \| |   |   |   |   |   |   |   |   |  
+\| **Total Score (+)**   \|            \|          **0**          \|     **9**     \|     **39**    \|     **31**    \| |   |   |   |   |   |   |   |   |  
+\| **Total Score (-)**   \|            \|          **0**          \|    **-31**    \|     **-5**    \|     **-9**    \| |   |   |   |   |   |   |   |   |  
+\| **Total Net Score**   \|            \|          **0**          \|    **-22**    \|    **+34**    \|    **+22**    \| |   |   |   |   |   |   |   |   |  
+
+
+<!--EndFragment-->
+</body>
+
+</html>
+
 
 <meta name=Generator content="Microsoft Excel">
 <!--[if !mso]>
