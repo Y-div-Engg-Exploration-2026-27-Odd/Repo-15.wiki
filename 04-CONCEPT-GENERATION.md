@@ -121,6 +121,7 @@ td
 
 4.2 FUNCTION TREE 
 --
+<img width="695" height="418" alt="WhatsApp Image 2026-10-12 at 5 08 09 PM" src="https://github.com/user-attachments/assets/a12bd0ab-abe7-46b8-a297-c562a97b6103" />
 
 
 
@@ -184,6 +185,7 @@ td
 
 4.2 MORPHOLOGICAL CHART 
 --
+<img width="1592" height="696" alt="WhatsApp Image 2026-10-12 at 5 10 14 PM" src="https://github.com/user-attachments/assets/d10f8534-b295-4ada-9bb2-08a67bea3429" />
 
 
 
@@ -245,5 +247,7 @@ td
 <body link="#0563C1" vlink="#954F72">
 
 
-4.4 GRNETATED CONCEPTS 
+4.4 GENERATED CONCEPTS 
 --
+
+<img width="1600" height="300" alt="WhatsApp Image 2026-10-12 at 5 13 09 PM" src="https://github.com/user-attachments/assets/69002a9d-a3fc-468f-adbd-806f04f3c37e" />
