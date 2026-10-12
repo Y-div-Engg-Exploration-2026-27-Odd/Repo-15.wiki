@@ -57,6 +57,75 @@ td
 
 PUGH CHART 
 --
+<html xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:x="urn:schemas-microsoft-com:office:excel" xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+
+<meta name=Generator content="Microsoft Excel">
+<!--[if !mso]>
+<style>
+v\:* {behavior:url(#default#VML);}
+o\:* {behavior:url(#default#VML);}
+x\:* {behavior:url(#default#VML);}
+.shape {behavior:url(#default#VML);}
+</style>
+<![endif]-->
+<style>
+<!--.font0
+	{color:#000000;
+	font-size:11.0pt;
+	font-family:Calibri;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-left:1px;
+	padding-right:1px;
+	mso-ignore:padding;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	mso-number-format:General;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	text-align:general;
+	vertical-align:middle;
+	white-space:nowrap;
+	mso-rotate:0;
+	mso-protection:locked visible;}
+-->
+</style>
+</head>
+<body>
+<!--StartFragment-->
+
+PUGH CHART ANALYSIS |   |   |   |   |  
+-- | -- | -- | -- | -- | --
+Autonomous Screed Smoothing Robot |   |   |   |   |  
+Design Objectives | Weights | Concept 1 | Concept 2 | Concept 3 | Concept 4
+Safety | 9 | − | DATUM | + | 0
+Ease of Use | 8 | 0 | DATUM | + | −
+Portability | 7 | + | DATUM | − | +
+Use of Standard Parts | 6 | + | DATUM | 0 | +
+Cost | 5 | + | DATUM | − | +
+Total Score (+) |   | 18 | 0 | 17 | 18
+Total Score (−) |   | −9 | 0 | −12 | −8
+Total Net Score |   | 9 | 0 | 5 | 10
+Scoring: + = Better than datum; − = Worse than datum; 0 = Equal to datum. |   |   |   |   |  
+
+
+<!--EndFragment-->
+</body>
+
+</html>
 
 
 
@@ -431,13 +500,76 @@ td
 
 <body link="#0563C1" vlink="#954F72">
 
-(5.5.1. SUBSYSTEM TABLE)
---
-<html xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:x="urn:schemas-microsoft-com:office:excel"
-xmlns="http://www.w3.org/TR/REC-html40">
+(5.5.1. SUBSYSTEM TABLE
 
 <head>
+<html xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:x="urn:schemas-microsoft-com:office:excel" xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+
+<meta name=Generator content="Microsoft Excel">
+<!--[if !mso]>
+<style>
+v\:* {behavior:url(#default#VML);}
+o\:* {behavior:url(#default#VML);}
+x\:* {behavior:url(#default#VML);}
+.shape {behavior:url(#default#VML);}
+</style>
+<![endif]-->
+<style>
+<!--.font0
+	{color:#000000;
+	font-size:11.0pt;
+	font-family:Calibri;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-left:1px;
+	padding-right:1px;
+	mso-ignore:padding;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	mso-number-format:General;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	text-align:general;
+	vertical-align:middle;
+	white-space:nowrap;
+	mso-rotate:0;
+	mso-protection:locked visible;}
+-->
+</style>
+</head>
+<body>
+<!--StartFragment-->
+
+1. SUBSYSTEM TABLE |   |   |   |   |   |   |   |   |   |   |   |   |  
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+Project: Autonomous Screed Smoothing Robot (ASSR) |   |   |   |   |   |   |   |   |   |   |   |   |  
+No. | Subsystem | Components | Function |   |   |   |   |   |   |   |   |   |  
+1 | Mobility (Drive) Subsystem | Robot chassis, 4 DC geared motors, rubber wheels, motor driver module | Moves the robot across the floor in straight paths and supports automatic turning to cover the entire working area. |   |   |   |   |   |   |   |   |   |  
+2 | Control and Navigation Subsystem | ESP32 microcontroller, ultrasonic sensors, motor driver, mobile phone interface | Acts as the brain of the robot. Controls movement, processes sensor data, detects obstacles, and manages parallel-pass navigation. |   |   |   |   |   |   |   |   |   |  
+3 | Laser Leveling Subsystem | Laser level, laser receiver or reference sensor, mounting bracket | Provides a reference for the required floor height and helps the robot maintain the desired screed level. |   |   |   |   |   |   |   |   |   |  
+4 | Smoothing Mechanism Subsystem | Steel smoothing blade, adjustable mounting frame, height-adjustment mechanism, support brackets | Smooths the pre-spread cement-sand screed and allows the blade height to be adjusted to achieve the required floor finish. |   |   |   |   |   |   |   |   |   |  
+5 | Power Subsystem | Rechargeable battery pack, battery holder, voltage regulator, power switch, connecting wires | Supplies electrical power to the controller, motors, sensors, and other electronic components. |   |   |   |   |   |   |   |   |   |  
+6 | Mobile Interface Subsystem | Smartphone, Bluetooth or Wi-Fi communication, ESP32 | Allows the operator to start, stop, and monitor the robot during operation. |   |   |   |   |   |   |   |   |   |  
+7 | Safety and Obstacle Detection Subsystem | Ultrasonic sensors, ESP32 controller, motor driver | Detects walls and obstacles and immediately stops the robot to help prevent collisions |   |   |   |   |   |   |   |   |   |  
+
+
+<!--EndFragment-->
+</body>
+
+</html>
 
 <meta name=ProgId content=Excel.Sheet>
 <meta name=Generator content="Microsoft Excel 15">
