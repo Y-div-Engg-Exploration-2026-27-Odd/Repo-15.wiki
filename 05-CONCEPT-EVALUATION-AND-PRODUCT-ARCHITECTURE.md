@@ -146,14 +146,14 @@ td
 
 Design   Objectives | Weight | Concept 1 (Datum) | Concept 2 | Concept 3 | Concept 4
 -- | -- | -- | -- | -- | --
-Safety | 9 | \(+9\) | \(+9\) | \(+18\) | \(-9\)
-Ease of Use | 8 | \(+8\) | \(-8\) | \(+16\) | \(+8\)
-Portability | 7 | \(-7\) | \(-14\) | \(+7\) | \(+14\)
-Use of Standard Parts | 6 | \(+12\) | \(-6\) | \(+6\) | \(+12\)
-Cost | 5 | \(-10\) | \(-10\) | \(-5\) | \(+10\)
-Total Score (+) |   | 26 | 9 | 39 | 31
-Total Score (-) |   | -17 | -31 | -5 | -9
-Total Net Score |   | 12 | -22 | 34 | 22
+Safety | 9 | 0 | \(+9\) | \(+18\) | \(-9\)
+Ease of Use | 8 | 0 | \(-8\) | \(+16\) | \(+8\)
+Portability | 7 | 0 | \(-14\) | \(+7\) | \(+14\)
+Use of Standard Parts | 6 | 0 | \(-6\) | \(+6\) | \(+12\)
+Cost | 5 | 0 | \(-10\) | \(-5\) | \(+10\)
+Total Score (+) |   | 0 | 9 | 39 | 31
+Total Score (-) |   | 0 | -31 | -5 | -9
+Total Net Score |   | 0 | -22 | 34 | 22
 
 
 
@@ -299,11 +299,11 @@ td
 
 Design No. | Objective | Score Allocated | Justification for the Score
 -- | -- | -- | --
-1 | Safety | 9 | Used   as the baseline for comparing the safety performance of all concepts.
-  | Ease   of Use | 8| Used   as the baseline for comparing ease of operation.
-  | Portability | -7 | Used   as the baseline for comparing portability and transportation.
-  | Use   of Standard Parts | 12| Used   as the baseline for comparing the use of standard components.
-  | Cost | -10 | Used   as the baseline for comparing manufacturing and assembly costs.
+1 | Safety | DATUM | Used   as the baseline for comparing the safety performance of all concepts.
+  | Ease   of Use | DATUM | Used   as the baseline for comparing ease of operation.
+  | Portability | DATUM | Used   as the baseline for comparing portability and transportation.
+  | Use   of Standard Parts | DATUM | Used   as the baseline for comparing the use of standard components.
+  | Cost | DATUM | Used   as the baseline for comparing manufacturing and assembly costs.
 2 | Safety | 9 | Tracked   drive system provides better stability and traction on screed surfaces.
   | Ease   of Use | -8 | Tracked   mechanism is more complex to operate and maintain.
   | Portability | -14 | Heavy   tracked chassis reduces portability and makes transportation difficult.
@@ -445,6 +445,10 @@ td
 </head>
 
 <body link="#0563C1" vlink="#954F72">
+
+<img width="1312" height="1199" alt="image" src="https://github.com/user-attachments/assets/17a90eb3-4c6b-42ee-ae19-ee9bff47fd8f" />
+
+
 
 
 
