@@ -182,6 +182,7 @@ td
 <body link="#0563C1" vlink="#954F72">
 
 
+
 5.2 SELECTED DESIGN 
 --
 
@@ -244,6 +245,7 @@ td
 <body link="#0563C1" vlink="#954F72">
 
 
+
 5.3 PRODUCT ARCHITECTURE 
 --
 
@@ -303,6 +305,7 @@ td
 </head>
 
 <body link="#0563C1" vlink="#954F72">
+<img width="1112" height="754" alt="image" src="https://github.com/user-attachments/assets/055b50c8-07f9-4ec5-beb0-fcbb72905c5f" />
 
 
 5.4 FUNCTION CLUSTERING 
