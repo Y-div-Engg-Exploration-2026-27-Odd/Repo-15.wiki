@@ -501,7 +501,12 @@ td
 
 <body link="#0563C1" vlink="#954F72">
 
+<img width="1280" height="898" alt="image" src="https://github.com/user-attachments/assets/8e038dfa-5eba-4cf1-80e3-11c9ec79ca9c" />
+
+
 
 
  DESIGN 04
 --
+
+<img width="1280" height="938" alt="image" src="https://github.com/user-attachments/assets/b479d3f5-f128-4a30-8efc-02ded8f19bac" />
