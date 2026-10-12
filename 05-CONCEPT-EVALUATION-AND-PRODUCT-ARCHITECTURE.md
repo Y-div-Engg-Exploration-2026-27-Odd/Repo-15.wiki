@@ -190,6 +190,86 @@ td
 
 5.1 JUSTIFICATION FOR SCORE GIVEN 
 --
+<html xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:x="urn:schemas-microsoft-com:office:excel" xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+
+<meta name=Generator content="Microsoft Excel">
+<!--[if !mso]>
+<style>
+v\:* {behavior:url(#default#VML);}
+o\:* {behavior:url(#default#VML);}
+x\:* {behavior:url(#default#VML);}
+.shape {behavior:url(#default#VML);}
+</style>
+<![endif]-->
+<style>
+<!--.font0
+	{color:#000000;
+	font-size:11.0pt;
+	font-family:Calibri;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-left:1px;
+	padding-right:1px;
+	mso-ignore:padding;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	mso-number-format:General;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	text-align:general;
+	vertical-align:middle;
+	white-space:nowrap;
+	mso-rotate:0;
+	mso-protection:locked visible;}
+-->
+</style>
+</head>
+<body>
+<!--StartFragment-->
+
+Task 3: Justification for the Scores Given |   |   |   |   |   |   |   |   |  
+-- | -- | -- | -- | -- | -- | -- | -- | -- | --
+Project: Autonomous Screed Smoothing Robot |   |   |   |   |   |   |   |   |  
+Design No. | Objective | Score Allocated | Justification for the Score |   |   |   |   |   |  
+1 | Safety | − | Exposed moving parts may increase the risk of injury during operation. |   |   |   |   |   |  
+1 | Ease of Use | 0 | The basic operating mechanism provides a standard level of user convenience. |   |   |   |   |   |  
+1 | Portability | + | The compact frame makes the robot easier to move and transport. |   |   |   |   |   |  
+1 | Use of Standard Parts | + | Common motors, wheels, fasteners, and electronic components can be used. |   |   |   |   |   |  
+1 | Cost | + | The simple mechanical structure helps reduce manufacturing costs. |   |   |   |   |   |  
+2 | Safety | DATUM | Baseline design used to compare operational safety. |   |   |   |   |   |  
+2 | Ease of Use | DATUM | Baseline design used to compare ease of operation. |   |   |   |   |   |  
+2 | Portability | DATUM | Baseline design used to compare size and transportation requirements. |   |   |   |   |   |  
+2 | Use of Standard Parts | DATUM | Baseline design used to compare the availability of standard components. |   |   |   |   |   |  
+2 | Cost | DATUM | Baseline design used to compare overall construction costs. |   |   |   |   |   |  
+3 | Safety | + | Sensor-based obstacle detection can improve safety during operation. |   |   |   |   |   |  
+3 | Ease of Use | + | Automatic movement and parallel-pass operation reduce manual effort. |   |   |   |   |   |  
+3 | Portability | − | Additional mechanisms and structural components may increase the robot's weight. |   |   |   |   |   |  
+3 | Use of Standard Parts | 0 | Standard motors and electronic components can be used with the design. |   |   |   |   |   |  
+3 | Cost | − | Additional sensors and automation components may increase the total cost. |   |   |   |   |   |  
+4 | Safety | 0 | The design provides a safety level comparable to the baseline concept. |   |   |   |   |   |  
+4 | Ease of Use | − | Manual adjustments may be required to maintain the smoothing blade's height. |   |   |   |   |   |  
+4 | Portability | + | A simple, lightweight frame can make transportation easier. |   |   |   |   |   |  
+4 | Use of Standard Parts | + | Standard motors, wheels, metal sections, and fasteners simplify construction. |   |   |   |   |   |  
+4 | Cost | + | A simple mechanical arrangement can reduce fabrication and assembly costs |   |   |   |   |   |  
+
+
+<!--EndFragment-->
+</body>
+
+</html>
 
 
 
