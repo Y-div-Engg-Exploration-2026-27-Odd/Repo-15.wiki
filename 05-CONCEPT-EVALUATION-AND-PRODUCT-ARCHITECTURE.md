@@ -521,7 +521,6 @@ td
 
 5.5 INTERACTION BETWEEN SUBSYSTEMS 
 --
-<img width="1068" height="669" alt="image" src="https://github.com/user-attachments/assets/cd7ab1f2-6394-46be-be9a-bd8b0d4eab7a" />
 
 
 
@@ -784,6 +783,9 @@ td
 
 (5.5.2 SUBSYSTEM INTERACTION DIAGRAM)
 --
+
+<img width="1068" height="669" alt="image" src="https://github.com/user-attachments/assets/cd7ab1f2-6394-46be-be9a-bd8b0d4eab7a" />
+
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
 xmlns="http://www.w3.org/TR/REC-html40">
