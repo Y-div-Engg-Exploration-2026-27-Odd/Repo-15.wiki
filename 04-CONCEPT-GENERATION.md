@@ -502,7 +502,6 @@ td
 4.4 GENERATED CONCEPTS 
 --
 
-<img width="1600" height="300" alt="WhatsApp Image 2026-10-12 at 5 13 09 PM" src="https://github.com/user-attachments/assets/69002a9d-a3fc-468f-adbd-806f04f3c37e" />
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -565,9 +564,6 @@ td
  DESIGN 03
 --
 
-<html xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:x="urn:schemas-microsoft-com:office:excel"
-xmlns="http://www.w3.org/TR/REC-html40">
 
 <head>
 
@@ -626,7 +622,7 @@ td
 4.4 GENERATED CONCEPTS 
 --
 
-<img width="1600" height="300" alt="WhatsApp Image 2026-10-12 at 5 13 09 PM" src="https://github.com/user-attachments/assets/69002a9d-a3fc-468f-adbd-806f04f3c37e" />
+
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
