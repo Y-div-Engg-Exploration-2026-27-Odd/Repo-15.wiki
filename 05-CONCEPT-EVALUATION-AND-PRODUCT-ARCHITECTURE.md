@@ -367,6 +367,7 @@ td
 </head>
 
 <body link="#0563C1" vlink="#954F72">
+<img width="1104" height="783" alt="image" src="https://github.com/user-attachments/assets/66db7375-3231-44c9-963a-05351f249351" />
 
 
 5.5 INTERACTION BETWEEN SUBSYSTEMS 
