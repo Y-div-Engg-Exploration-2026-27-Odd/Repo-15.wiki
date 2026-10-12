@@ -648,10 +648,7 @@ No. | Subsystem | Components | Function
 </html>
 
 
-<!--EndFragment-->
-</body>
 
-</html>
 
 <meta name=ProgId content=Excel.Sheet>
 <meta name=Generator content="Microsoft Excel 15">
