@@ -58,73 +58,109 @@ td
 PUGH CHART 
 --
 
-<head><html xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:x="urn:schemas-microsoft-com:office:excel" xmlns="http://www.w3.org/TR/REC-html40">
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
 <head>
 
-<meta name=Generator content="Microsoft Excel">
-<!--[if !mso]>
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/User/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/User/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
 <style>
-v\:* {behavior:url(#default#VML);}
-o\:* {behavior:url(#default#VML);}
-x\:* {behavior:url(#default#VML);}
-.shape {behavior:url(#default#VML);}
-</style>
-<![endif]-->
-<style>
-<!--.font0
-	{color:#000000;
-	font-size:11.0pt;
-	font-family:Calibri;
-	font-weight:400;
-	font-style:normal;
-	text-decoration:none;}
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+.font5
+	{color:black;
+	font-size:8.0pt;
+	font-weight:700;
+	font-style:italic;
+	text-decoration:none;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
 br
 	{mso-data-placement:same-cell;}
 td
 	{padding-top:1px;
-	padding-left:1px;
 	padding-right:1px;
+	padding-left:1px;
 	mso-ignore:padding;
-	color:#000000;
+	color:black;
 	font-size:11.0pt;
 	font-weight:400;
 	font-style:normal;
 	text-decoration:none;
-	font-family:Calibri;
-	mso-generic-font-family:auto;
-	mso-font-charset:134;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
 	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
 	border:none;
 	mso-background-source:auto;
 	mso-pattern:auto;
-	text-align:general;
-	vertical-align:middle;
+	mso-protection:locked visible;
 	white-space:nowrap;
-	mso-rotate:0;
-	mso-protection:locked visible;}
+	mso-rotate:0;}
+.xl65
+	{font-size:8.0pt;
+	font-weight:700;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	white-space:normal;}
+.xl66
+	{font-size:8.0pt;
+	font-weight:700;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	vertical-align:middle;
+	white-space:normal;}
+.xl67
+	{font-size:8.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	vertical-align:middle;
+	white-space:normal;}
 -->
 </style>
 </head>
-<body>
-<!--StartFragment-->
 
-\| **Design Objectives** \| **Weight** \| **Concept 1** *(Datum)* \| **Concept 2** \| **Concept 3** \| **Concept 4** \| |   |   |   |   |   |   |   |   |  
--- | -- | -- | -- | -- | -- | -- | -- | -- | --
-\| --------------------- \| :--------: \| :---------------------: \| :-----------: \| :-----------: \| :-----------: \| |   |   |   |   |   |   |   |   |  
-\| Safety                \|      9     \|        **DATUM**        \|       +       \|       ++      \|       -       \| |   |   |   |   |   |   |   |   |  
-\| Ease of Use           \|      8     \|        **DATUM**        \|       -       \|       ++      \|       +       \| |   |   |   |   |   |   |   |   |  
-\| Portability           \|      7     \|        **DATUM**        \|       --      \|       +       \|       ++      \| |   |   |   |   |   |   |   |   |  
-\| Use of Standard Parts \|      6     \|        **DATUM**        \|       -       \|       +       \|       ++      \| |   |   |   |   |   |   |   |   |  
-\| Cost                  \|      5     \|        **DATUM**        \|       --      \|       -       \|       ++      \| |   |   |   |   |   |   |   |   |  
-\| **Total Score (+)**   \|            \|          **0**          \|     **9**     \|     **39**    \|     **31**    \| |   |   |   |   |   |   |   |   |  
-\| **Total Score (-)**   \|            \|          **0**          \|    **-31**    \|     **-5**    \|     **-9**    \| |   |   |   |   |   |   |   |   |  
-\| **Total Net Score**   \|            \|          **0**          \|    **-22**    \|    **+34**    \|    **+22**    \| |   |   |   |   |   |   |   |   |  
+<!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]--><!--TgQPHd|||[]-->
+
+<body link="#0563C1" vlink="#954F72">
 
 
-<!--EndFragment-->
+Design   Objectives | Weight | Concept 1 (Datum) | Concept 2 | Concept 3 | Concept 4
+-- | -- | -- | -- | -- | --
+Safety | 9 | 0 | \(+9\) | \(+18\) | \(-9\)
+Ease of Use | 8 | 0 | \(-8\) | \(+16\) | \(+8\)
+Portability | 7 | 0 | \(-14\) | \(+7\) | \(+14\)
+Use of Standard Parts | 6 | 0 | \(-6\) | \(+6\) | \(+12\)
+Cost | 5 | 0 | \(-10\) | \(-5\) | \(+10\)
+Total Score (+) |   | 0 | 9 | 39 | 31
+Total Score (-) |   | 0 | -31 | -5 | -9
+Total Net Score |   | 0 | -22 | 34 | 22
+
+
+
 </body>
 
 </html>
+
 
 
 <meta name=Generator content="Microsoft Excel">
