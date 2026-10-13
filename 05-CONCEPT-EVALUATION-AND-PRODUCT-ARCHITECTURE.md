@@ -146,14 +146,14 @@ td
 
 Design   Objectives | Weight | Concept 1 (Datum) | Concept 2 | Concept 3 | Concept 4
 -- | -- | -- | -- | -- | --
-Safety | 9 | 0 | \(+\) | \(++\) | \(-\)
-Ease of Use | 8 | 0 | \(-\) | \(++\) | \(+\)
-Portability | 7 | 0 | \(--\) | \(+\) | \(++\)
-Use of Standard Parts | 6 | 0 | \(-\) | \(+\) | \(++\)
+Safety | 9 | DATUM | \(+\) | \(++\) | \(-\)
+Ease of Use | 8 | DATUM| \(-\) | \(++\) | \(+\)
+Portability | 7 | DATUM | \(--\) | \(+\) | \(++\)
+Use of Standard Parts | 6 | DATUM| \(-\) | \(+\) | \(++\)
 Cost | 5 | 0 | \(--\) | \(-\) | \(++\)
-Total Score (+) |   | 0 | 9 | 39 | 31
-Total Score (-) |   | 0 | -31 | -5 | -9
-Total Net Score |   | 0 | -22 | 34 | 22
+Total Score (+) |   | DATUM| 9 | 39 | 31
+Total Score (-) |   | DATUM | -31 | -5 | -9
+Total Net Score |   | DATUM | -22 | 34 | 22
 
 
 
