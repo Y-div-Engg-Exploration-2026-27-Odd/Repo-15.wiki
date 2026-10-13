@@ -151,9 +151,9 @@ Ease of Use | 8 | DATUM| \(-\) | \(++\) | \(+\)
 Portability | 7 | DATUM | \(--\) | \(+\) | \(++\)
 Use of Standard Parts | 6 | DATUM| \(-\) | \(+\) | \(++\)
 Cost | 5 | 0 | \(--\) | \(-\) | \(++\)
-Total Score (+) |   | DATUM| 9 | 39 | 31
-Total Score (-) |   | DATUM | -31 | -5 | -9
-Total Net Score |   | DATUM | -22 | 34 | 22
+Total Score (+) |  35 | DATUM| 9 | 39 | 31
+Total Score (-) |  0 | DATUM | -31 | -5 | -9
+Total Net Score |   35| DATUM | -22 | 34 | 22
 
 
 
